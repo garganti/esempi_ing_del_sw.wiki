@@ -26,12 +26,4 @@ Si vuole implementare il tutto con una architettura a tre livelli.
 
 [2. creiamo il livello business/persistenza degli oggetti](secondolivello.md)
 
-### 3. progetto webapp vaadin
-E' basato su vaadin (https://vaadin.com/) che permette di scrivere una web app interamente in java
-
-https://start.vaadin.com/app
-
-1. scarichiamo un progetto d'esempio da https://vaadin.com/hello-world-starters puro java 
-2. lo salviamo le lo aprimo con eclipse come progetto maven
-3. lo eseguiamo con run maven jetty:run
-4. lo modifichiamo per visualizzare in una grid il contenuto del DB
+[3. creiamo il livello di presentazione](presentationlayer.md)
