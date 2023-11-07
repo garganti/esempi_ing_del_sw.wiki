@@ -1,0 +1,23 @@
+### 3.B progetto con interfaccia a riga di comando a terminale
+
+La prima soluzione è quella in cui usiamo come livello di presentazione un semplice terminale a caratteri (commmand line interface).
+Creiamo a questo punto come al solito un progetto Java maven, ad esempio `contatti_cli`.
+
+Questo progetto dipenderà da:
+
+* SQLITE (da mettere nel pom al solito per i driver)
+* JOOQ (solo il pirmo jar)
+* il progetto contatti_jooq (da mattere in maven (meglio) o come dipendenza di eclipse).
+
+Possiamo a questo punto procedere con la scrittura di un main che faccia la mia interfaccia a caratteri.
+In questo progetto possiamo usare gli oggetti Java per indirizzo. Non usiamo MAI istruzioni SQL.
+
+### 3.B progetto con interfaccia web (webapp) basato su vaadin
+E' basato su vaadin (https://vaadin.com/) che permette di scrivere una web app interamente in java
+
+https://start.vaadin.com/app
+
+1. scarichiamo un progetto d'esempio da https://vaadin.com/hello-world-starters puro java 
+2. lo salviamo le lo aprimo con eclipse come progetto maven
+3. lo eseguiamo con run maven jetty:run
+4. lo modifichiamo per visualizzare in una grid il contenuto del DB
