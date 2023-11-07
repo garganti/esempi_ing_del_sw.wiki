@@ -24,12 +24,7 @@ Si vuole implementare il tutto con una architettura a tre livelli.
 
 [1. come creare il progetto db](primolivello.md)
 
-### 2. progetto JOOQ
-E' basato su JOOQ (https://www.jooq.org/) che crea a partre da un DB le classi java per la persistenza (senza scrivere SQL)
-
-1-3 come prima
-4. scriviamo il codice per generare le classi (in alternativa si può fare con maven)
-5. scriviamo del codice di esempio di accesso al DB
+[2. creiamo il livello business/persistenza degli oggetti](secondolivello.md)
 
 ### 3. progetto webapp vaadin
 E' basato su vaadin (https://vaadin.com/) che permette di scrivere una web app interamente in java
