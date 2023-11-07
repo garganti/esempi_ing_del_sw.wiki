@@ -4,7 +4,7 @@ Prova di applicazione per il corso di ing. del software per studiare l'architett
 
 ### Requisiti (breve)
 
-Ogni contatto è un indirizzo e un nome.
+Ogni contatto è un nome e un `NOME` (come testo) e un `NUMTELEFONO` sempre come testo.
 Si vuole visualizzare i contatti e inserirne uno nuovo.
 
 ### Specifica dei requisiti
