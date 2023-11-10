@@ -13,8 +13,8 @@ Possiamo a questo punto procedere con la scrittura di un main che faccia la mia 
 In questo progetto possiamo usare gli oggetti Java per indirizzo. Non usiamo MAI istruzioni SQL.
 
 ### 3.B progetto con interfaccia web (webapp) basato su vaadin
-E' basato su vaadin (https://vaadin.com/) che permette di scrivere una web app interamente in java
-
+E' basato su vaadin (https://vaadin.com/) che permette di scrivere una web app interamente in java.
+Lo scheletro d'esempio è stato creato usando questo tool:
 https://start.vaadin.com/app
 
 1. scarichiamo un progetto d'esempio da https://vaadin.com/hello-world-starters puro java 
