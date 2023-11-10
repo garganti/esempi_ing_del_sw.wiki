@@ -1,4 +1,4 @@
-# applicazione contatti design dell'architettura + sviluppo del prototipo
+# Esempi di architetture per l'applicazione contatti 
 
 Prova di applicazione per il corso di ing. del software per studiare l'architettura a 3 livelli con una piccola app per la gestione di contatti. 
 
