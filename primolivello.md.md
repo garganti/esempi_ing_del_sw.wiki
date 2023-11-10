@@ -21,6 +21,8 @@ Vediamo i singoli passi.
 
 ### 1. creazione di un progetto java 
 Al solito, new java project
+> attenzione, in questi progetti non usiamo la modularità di Java 9, quindi
+> non creare il file `module-info.java` (oppure cancellalo)
 
 ### 2. trasformazione in maven
 tasto destro sul progetto --> Configure --> Convert to maven project
