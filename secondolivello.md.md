@@ -32,6 +32,12 @@ manually for code generation -->
 ```
 Aggiungiamo anche la dipendenza (con maven o con eclipse) al progetto 1 di db (non è necessario ma così possiamo accedere alle costanti delle classi là).
 
+> se usi maven, puoi aggiungere la dipendenza nel pom (un po' più complesso)
+
+> se usi le dipendenze di progetti eclipse puoi fare così: tasto destro -> Build path -> Configure Build Path
+> poi vai sul tab Project e aggiungi il progetto 1 sotto le dipendenze del classpath
+
+
 ### 4. scriviamo il codice per generare le classi 
 
 Adesso generiamo automaticamente il codice Java per accedere al db. Per fare questo scriviamo del codice java (in alternativa si può fare con maven).
