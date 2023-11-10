@@ -10,7 +10,9 @@ Si vuole visualizzare i contatti e inserirne uno nuovo.
 ### Specifica dei requisiti
 TODO casi d'uso etc.
 
-### Architettura a tre livelli
+# Architetture
+
+## Architettura a tre livelli
 
 Si vuole implementare il tutto con una architettura a tre livelli.
 
@@ -18,12 +20,22 @@ Si vuole implementare il tutto con una architettura a tre livelli.
 
 2. Il secondo livello business e persistenza è il progetto  contatti_jooq
 
-3. il terzo livello è quello di presentazione con vaadin ed è il progetto contatti_webapp_vaadin
+3. il terzo livello è quello di presentazione 
+    * con una interfaccia CLI (testuale) molto semplice
+    * con vaadin ed è il progetto contatti_webapp_vaadin
 
-## passo dopo passo
+#### passo dopo passo
 
 [1. come creare il progetto db](primolivello.md)
 
 [2. creiamo il livello business/persistenza degli oggetti](secondolivello.md)
 
 [3. creiamo il livello di presentazione](presentationlayer.md)
+
+## esempio di invocazione implicita
+
+il progetto contatti_invimplicita
+
+## esempio di MVC
+
+il progetto contattiMVC
