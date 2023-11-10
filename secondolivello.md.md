@@ -29,11 +29,6 @@ manually for code generation -->
 	<artifactId>jooq-codegen</artifactId>
 	<version>3.18.7</version>
 </dependency>
-<dependency>
-	<groupId>org.vaadin.artur</groupId>
-	<artifactId>a-vaadin-helper</artifactId>
-	<version>1.9.0</version>
-</dependency>
 ```
 Aggiungiamo anche la dipendenza (con maven o con eclipse) al progetto 1 di db (non è necessario ma così possiamo accedere alle costanti delle classi là).
 
