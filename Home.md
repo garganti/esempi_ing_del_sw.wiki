@@ -24,6 +24,9 @@ Si vuole implementare il tutto con una architettura a tre livelli.
     * con una interfaccia CLI (testuale) molto semplice
     * con vaadin ed è il progetto contatti_webapp_vaadin
 
+Puoi scaricare tutto il codice già completo facendo il clone di questo progetto. 
+Altrimenti costruisci i diversi progetti tu seguendo questa guida passo a passo.
+
 #### passo dopo passo
 
 [1. come creare il progetto db](primolivello.md)
