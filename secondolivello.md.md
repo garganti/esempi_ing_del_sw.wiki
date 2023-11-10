@@ -57,7 +57,8 @@ GenerationTool.generate(configuration);
 ```
 Alcune note: 
 * dobbiamo dire dove trova il file con il DB. Si può usare ad esempio `CreateDB.DB_URL` che avevamo definito
-* dobbiamo dire dove viene generato il codice. Si può dire ad esempio in `src-generated`. E' importante poi aggiungere questo folder tra i folder che contengono codice.
+* dobbiamo dire dove viene generato il codice. Si può dire ad esempio in `src-generated`. 
+E' importante poi aggiungere questo folder tra i folder che contengono codice (con build path-> add as source folder)
 
 
 ### 5. scriviamo del codice di esempio di accesso al DB
