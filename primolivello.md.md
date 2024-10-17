@@ -38,7 +38,8 @@ Nel pom.xml dobbiamo aggiungere le dipendenze:
 </dependency>
 ```
 ### 4. Creazione del DB
-Il DB sarà in un file, chiamiamolo ```indirizzi.db3``` e decidiamo di metterlo nella directory. Ad esempio in ```db``` come sottodirectory di codice. Dobbiamo creare la directory perchè il programma crea il file del db ma non la directory.
+Il DB sarà in un file, chiamiamolo ```indirizzi.db3``` e decidiamo di metterlo in una directory del mio file system. 
+Ad esempio in ```db``` come sottodirectory di codice. Dobbiamo creare la directory perchè il programma crea il file del db ma non la directory.
 
 Possiamo decidere poi di mettere anche questo file su github così chiunque potrà quando fa il clone avere già un db con alcuni dati, oppure decidere di ignorarlo.
 
