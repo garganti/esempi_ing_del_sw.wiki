@@ -41,6 +41,8 @@ Nel pom.xml dobbiamo aggiungere le dipendenze:
 Il DB sarà in un file, chiamiamolo ```indirizzi.db3``` e decidiamo di metterlo in una directory del mio file system. 
 Ad esempio in ```db``` come sottodirectory di codice. Dobbiamo creare la directory perchè il programma crea il file del db ma non la directory.
 
+Posso creare il db anche con DB Browser for SQLite
+
 Possiamo decidere poi di mettere anche questo file su github così chiunque potrà quando fa il clone avere già un db con alcuni dati, oppure decidere di ignorarlo.
 
 Per rifermi al file db dovrò usare l'url così composta: ```jdbc:sqlite:<PERCORSO DEL FILE>```. 
