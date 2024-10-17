@@ -127,5 +127,7 @@ stmt.close();
 conn.close();
 System.out.println("query eseguita con successo");
 ```
+## SVANTAGGI AD USARE SQL DIRETTO
 
+Usare SQL direttamente ha tantissimi svantaggi - di astrazione ma anche di sicurezza. 
 
