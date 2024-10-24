@@ -17,7 +17,8 @@ E' basato su vaadin (https://vaadin.com/) che permette di scrivere una web app i
 Lo scheletro d'esempio è stato creato usando questo tool:
 https://start.vaadin.com/app
 
-1. scarichiamo un progetto d'esempio da https://vaadin.com/hello-world-starters puro java 
+1. scarichiamo un progetto d'esempio da https://start.vaadin.com/app?continue
+2. facciamo un progetto puro java e per ora usiamo le Servlet
 2. lo salviamo le lo aprimo con eclipse come progetto maven
 3. lo eseguiamo con run maven `jetty:run`
 4. lo modifichiamo per visualizzare in una grid il contenuto del DB
