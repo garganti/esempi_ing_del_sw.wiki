@@ -47,13 +47,15 @@ Possiamo decidere poi di mettere anche questo file su github così chiunque potr
 
 Per rifermi al file db dovrò usare l'url così composta: ```jdbc:sqlite:<PERCORSO DEL FILE>```. 
 Non volendo inserire percorsi assoluti, userò solo percorsi relativi. Così chiunque aprirà il progetto potrà eseguirlo senza dove modificare nulla.
+Il percorso relativo parte dalla base del progetto eclipse. Ad esempio se dico ```d1\d3\temp.txt```, quando eseguo il programma, java andraà cercare nel folder ```d1``` nella root del progetto, poi nel sottofolder ```d2``` e lì dentro il file temp.txt-
 
 > Se usi dei percorsi come ```jdbc:sqlite:C:\Users\Angelo\Desktop\Progetto\indirizzi.db3```
 > chiunque aprirà il progetto avrà dei problemi perchè poi il progetto non esiste
 
-Possiamo quindi scrivere un main in cui proviamo a vedere se crea il DB:
+
+Possiamo quindi scrivere un **main** in cui proviamo a vedere se crea il DB:
 ```java
-public static String DB_REL_FILE = "../db/indirizzi.db3";
+public static String DB_REL_FILE = "db/indirizzi.db3";
 public static String DB_URL = "jdbc:sqlite:" + DB_REL_FILE;
 ...
 try {			
