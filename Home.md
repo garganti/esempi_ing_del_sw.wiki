@@ -29,7 +29,7 @@ Altrimenti costruisci i diversi progetti tu seguendo questa guida passo a passo.
 
 #### passo dopo passo
 
-[1. come creare il progetto db](primolivello.md)
+[1. come creare il progetto db](primolivello_db.md)
 
 [2. creiamo il livello business/persistenza degli oggetti](secondolivello.md)
 
