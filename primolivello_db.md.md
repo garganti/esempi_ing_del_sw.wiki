@@ -29,12 +29,12 @@ tasto destro sul progetto --> Configure --> Convert to maven project
 Il passo 1 e 2 possono essere uniti se si crea direttamente un progetto maven.
 
 ### 3. aggiunta delle dipendenze nel pom
-Nel pom.xml dobbiamo aggiungere le dipendenze:
+Nel pom.xml dobbiamo aggiungere le dipendenze (la versione corretta potrebbe cambiare):
 ```xml
 <dependency>
     <groupId>org.xerial</groupId>
     <artifactId>sqlite-jdbc</artifactId>
-    <version>3.43.2.2</version>
+    <version>3.50.3.0</version>
 </dependency>
 ```
 ### 4. Creazione del DB
