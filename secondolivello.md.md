@@ -1,10 +1,10 @@
-### 2. progetto JOOQ
+### 2. Progetto JOOQ
 
 Per realizzare il secondo livello usiamo JOOQ - in alternativa potremmo usare JPA, Hybernate ....
 
 E' basato su JOOQ (https://www.jooq.org/) che crea a partire da un DB le classi java per la persistenza. Questo ci permetterà di accedere al DB **senza scrivere codice SQL**. (JOOQ può essere usato anche in altro modo, con SQL)
 
-Accederemo (in lettura e scrittura) ai dati del db come oggetti Java.
+Accederemo (in lettura e scrittura) ai dati del db come oggetti Java. Questo ci permette di evitare l'uso diretto di SQL rendendo la nostra applicazione più mantenibile, leggibile, e sicura.
 
 ### 1. creazione di un progetto java e trasformazione in maven
 come prima
