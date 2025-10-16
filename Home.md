@@ -27,6 +27,23 @@ Si vuole implementare il tutto con una architettura a tre livelli.
 Puoi scaricare tutto il codice già completo facendo il clone di questo progetto. 
 Altrimenti costruisci i diversi progetti tu seguendo questa guida passo a passo.
 
+```
+====================
+|   layer web/GUI  |
+====================
+        |
+        V
+====================
+|   layer logico   |
+====================
+        |
+        V
+====================
+|  layer database  |
+====================
+```
+
+
 #### passo dopo passo
 
 [1. come creare il progetto db](primolivello_db.md)
