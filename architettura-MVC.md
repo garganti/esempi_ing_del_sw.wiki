@@ -1,7 +1,7 @@
 Vogliamo organizzare l'applicazione contatti con una architettura model-view-controller.
 * il **modello** sarà una semplice lista di contatti che potrò leggere da DB (non ci preoccupiamo come)
 * la **view** mostra i contatti con String, non ha alcun riferimento ne al model ne al controller
-* il **controller**
+* il **controller** offre all'esterno la possibilità di aggiornare il modello e la view mediante l'aggiunat di contatti
 
 Nel MVC, nella versione che vediamo, il modello non dipende da nessuno, no sa chi è la view e chi lo controlla. La view anch'essa non dipende da nessuno (in molti casi dipenderà dal controller). Il controller prende sia la view che il modello.
 
