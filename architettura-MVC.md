@@ -15,8 +15,17 @@ public static Contatti retriveStudentFromDatabase() { ..}
 // ad esempio aggiungere un contatto
 public void addContatto(String n, String c) {... }
 ```
-
+Le operazioni invece che posso fare sulla **View**, rappresentato dalla classe `ContattiView` è solo quella della visualizzazione di una lista di stringhe, ognuna rappresenta i contatti.
 ```
 // stampa i contatti come lista di stringhe
 public void printContatti(List<String> listaDeiContatti) { ...}
+```
+Il **Controller**, implementato dalla classe `ContattiController`, è quello che ha un riferimento sia al Model che alla View e ha un metodo:
+```
+// per aggiornare il modello
+public void addContatto( ... ) { ...}
+```
+```
+// quando il modello è aggiornato, aggiorna anche la view
+private void updateView() { ...}
 ```
